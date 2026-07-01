@@ -12,3 +12,18 @@ Key Features:
   Reduces water and energy consumption through demand-based irrigation.
   Designed for integration with solar-powered water pumping systems.
   Supports sustainable and precision agriculture practices.
+
+# Crop Water Demand Based Irrigation Controller
+
+An Arduino-based automated irrigation controller that determines crop water demand and controls water delivery accordingly.
+
+## Hardware
+
+- Arduino Uno
+- Soil moisture sensor
+- Relay module
+- Pump controller
+
+## Application
+
+Solar powered irrigation automation.
